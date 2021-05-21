@@ -4,6 +4,8 @@ En ocasiones, encontrar el libro que buscamos en una biblioteca puede ser realme
 
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/logo.jpg)
 
+## Objetivo
+El objetivo de esta aplicación es poder encontrar fácilmente tanto un libro en particular, como varios libros que cumplan un filtro determinado. Se debe ir rellenando una serie de datos, como el número de páginas, el autor, la editorial…etc., y el programa selecciona libros de acuerdo con la elección del usuario. Puede encontrar tanto un libro específico, como varios que sean de una misma editorial, que tengan un número determinado de páginas, libros escritos por un mismo autor..etc. También podrían realizarse registros de nuevos libros introducidos por el usuario. 
 
 ## Funcionamiento
 ### 1.Diagrama de flujo
