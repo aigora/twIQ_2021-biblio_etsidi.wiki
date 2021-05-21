@@ -17,7 +17,7 @@ Una breve introducción del proceso llevado a cabo por el programa:
 ### Programa
 
 Al inicio de la aplicación, aparece esta imagen en donde se debe introducir el usuario y contraseña (la cual puede ser cambiada en el fichero clave.txt)
-![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/inicio.png)
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/menu2.png)
 
 Una vez que se introducen los datos correctos, aparece este menú de tres opciones: 
-![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/menu2.png)
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/inicio.png)
