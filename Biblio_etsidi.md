@@ -13,3 +13,8 @@ El objetivo de esta aplicación es poder encontrar fácilmente tanto un libro en
 ### 1.Diagrama de flujo
 Una breve introducción del proceso llevado a cabo por el programa:
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/DiagramaFlujo.png)
+
+### Programa
+
+Al inicio de la aplicación, aparece esta imagen en donde se debe introducir el usuario y contraseña (la cual puede ser cambiada en el fichero clave.txt)
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/inicio.png)
