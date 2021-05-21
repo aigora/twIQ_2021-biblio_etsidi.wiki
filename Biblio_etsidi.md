@@ -5,3 +5,5 @@ En ocasiones, encontrar el libro que buscamos en una biblioteca puede ser realme
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/logo.jpg)
 
 
+## Funcionamiento
+### 1.Diagrama de flujo
