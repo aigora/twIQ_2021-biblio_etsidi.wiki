@@ -9,4 +9,5 @@ El objetivo de esta aplicación es poder encontrar fácilmente tanto un libro en
 
 ## Funcionamiento
 ### 1.Diagrama de flujo
+Una breve introducción de el proceso llevado a cabo por el programa:
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/DiagramaFlujo.png)
