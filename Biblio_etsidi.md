@@ -23,6 +23,7 @@ Una vez que se introducen los datos correctos, aparece este menú de tres opcion
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/inicio.png)
 
 Si pulsamos la opción 1, nos aparecerá lo siguiente:
+
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.22.03.png)
 
 Escogemos la opción de filtrar por autor, y nos contesta con los libros encontrados (en el fichero de entrada.txt) 
