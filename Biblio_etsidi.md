@@ -21,3 +21,18 @@ Al inicio de la aplicación, aparece esta imagen en donde se debe introducir el 
 
 Una vez que se introducen los datos correctos, aparece este menú de tres opciones: 
 ![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/inicio.png)
+
+Si pulsamos la opción 1, nos aparecerá lo siguiente:
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.22.03.png)
+
+Escogemos la opción de filtrar por autor, y nos contesta con los libros encontrados (en el fichero de entrada.txt) 
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.22.25.png)
+
+Salimos de nuevo al inicio y esta vez seleccionamos la opción 2 de nueva entrada, a continuación nos piden los siguientes datos y nosotros introducimos un ejemplo:
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.23.00.png)
+volvemos al menú de inicio y comprobamos que el libro se ha quedado guardado en el fichero
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.51.36.png)
+
+Por último, la tercera opción es salir del programa
+
+![](https://github.com/aigora/twIQ_2021-biblio_etsidi/blob/master/WhatsApp-Image-2021-05-21-at-15.23.27.png)
